@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cbom-scanner"
+version = "0.1.0"
+description = "Static cryptographic inventory and CBOM (CycloneDX 1.6) generator with quantum-risk flagging"
+requires-python = ">=3.10"
+dependencies = ["cryptography>=42.0"]
+
+[project.scripts]
+cbom-scanner = "cbom_scanner.cli:main"
+
+[tool.setuptools]
+packages = ["cbom_scanner"]

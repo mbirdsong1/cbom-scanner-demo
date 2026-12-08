@@ -1,0 +1,2 @@
+[console_scripts]
+cbom-scanner = cbom_scanner.cli:main
